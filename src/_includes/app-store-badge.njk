@@ -1,5 +1,5 @@
 {#- Apple's official "Download on the App Store" badge, unaltered: black on light pages, white in dark mode.
-    Until the app is live it links to the TestFlight beta; set appStore in src/_data/site.json and it links there instead.
+    Links to site.appStore, falling back to the TestFlight beta if that is empty.
     Apple asks that the badge be at least 40px tall on screen and have clear space around it. -#}
 <a
   href="{{ site.appStore or site.testflight }}"

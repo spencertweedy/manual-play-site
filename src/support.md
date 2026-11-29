@@ -1,7 +1,7 @@
 ---
 layout: layouts/prose.njk
 title: Support
-description: Get help with Manual Play, or send feedback about the beta.
+description: Get help with Manual Play, or send feedback.
 ---
 
 I (Spencer) handle all feedback and requests as a one-person team. You can write to me with the address below, and I’ll try my darndest to help.
@@ -28,7 +28,3 @@ Manual Play finds releases by reading what your sources write and matching it to
 ### Does Manual Play sync between my devices?
 
 Yes. Your sources and listening history sync through your iCloud account, on iPhone, Mac, Apple Watch, and CarPlay.
-
-### How do I send feedback about the beta?
-
-In the TestFlight app, open Manual Play and tap Send Beta Feedback, or take a screenshot in Manual Play and share it with TestFlight. Email works too.
